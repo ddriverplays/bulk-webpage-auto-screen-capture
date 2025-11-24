@@ -1,0 +1,7 @@
+# Sample URLs for testing
+# Lines starting with # are ignored
+
+https://www.example.com
+https://github.com
+https://www.wikipedia.org
+https://www.python.org
